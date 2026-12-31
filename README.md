@@ -1,6 +1,5 @@
 NewYear2027
 
-<<<<<<< HEAD
 
 MAMIDALA SANJAY
 
@@ -8,5 +7,18 @@ MAMIDALA SANJAY
 
 
 
+Hello Guys! Good Morning to Everyone.
+***HAPPY NEW YEAR***
+HEAD
+HEAD
+Work on local project
 
 
+
+
+
+
+hello Sravanthi,
+
+doing great
+HAPPY NEW YEAR
