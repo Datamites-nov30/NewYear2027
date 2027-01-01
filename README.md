@@ -40,6 +40,3 @@ HAPPY NEW YEAR
 
 
 HAPPY NEW YEAR
-
-
->>>>>>> a65328f6cfe1fcf4949b6b10f70d157bfb2c29ee
